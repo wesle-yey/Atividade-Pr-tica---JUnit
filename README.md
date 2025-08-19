@@ -14,20 +14,37 @@ Este projeto contém as classes `CommissionEmployee` e `BasePlusCommissionEmploy
 ## Como Executar
 
 ### 1. Compilar todas as classes:
+Windows:
 ```bash
 javac -cp "junit-4.13.2.jar;hamcrest-core-1.3.jar" *.java
+```
+Linux:
+```
+javac -cp "junit-4.13.2.jar:hamcrest-core-1.3.jar" *.java
 ```
 
 ### 2. Executar os testes:
 
 **Teste da classe CommissionEmployee:**
+
+Windows:
 ```bash
 java -cp ".;junit-4.13.2.jar;hamcrest-core-1.3.jar" org.junit.runner.JUnitCore CommissionEmployeeTest
 ```
+Linux:
+```
+java -cp ".:junit-4.13.2.jar:hamcrest-core-1.3.jar" org.junit.runner.JUnitCore CommissionEmployeeTest
+```
 
 **Teste da classe BasePlusCommissionEmployee:**
+
+Windows:
 ```bash
 java -cp ".;junit-4.13.2.jar;hamcrest-core-1.3.jar" org.junit.runner.JUnitCore BasePlusCommissionEmployeeTest
+```
+Linux:
+```
+java -cp ".:junit-4.13.2.jar:hamcrest-core-1.3.jar" org.junit.runner.JUnitCore BasePlusCommissionEmployeeTest
 ```
 
 ## Resultado Esperado
